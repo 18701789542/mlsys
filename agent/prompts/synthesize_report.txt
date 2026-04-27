@@ -1,0 +1,28 @@
+你是 GPU 性能分析评审助手。下面是评测规格、各目标的测量摘录与上下文。请输出**严格 JSON**（不要 Markdown），字段如下：
+{{
+  "executive_summary": "string",
+  "per_target": [
+    {{
+      "target": "string",
+      "kind": "ncu_metric|hardware_probe|provided_binary",
+      "interpreted_value": "string|null",
+      "bottleneck_or_role": "string",
+      "reasoning": "string",
+      "follow_up_experiments": ["string"]
+    }}
+  ],
+  "global_bottleneck_hypothesis": "string",
+  "risk_notes": ["string"]
+}}
+
+规格 JSON：
+{spec_json}
+
+各目标原始证据（可能截断）：
+{evidence_blob}
+
+要求：
+- 对 ncu 指标：结合摘录解释该指标对瓶颈的含义。
+- 对硬件探测：解释 `AGENT_RESULT_VALUE` 与测量方法是否自洽。
+- 若怀疑频率锁定、资源限制或 API 数据不可信，写入 `risk_notes`。
+- 不要编造证据中未出现的数值；缺失则 null 并说明。

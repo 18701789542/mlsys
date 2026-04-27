@@ -1,0 +1,30 @@
+Loaded 7 targets; model='deepseek-reasoner'
+=== [1/7] physical_sm_count ===
+hardware probe physical_sm_count attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe physical_sm_count attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe physical_sm_count attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+=== [2/7] actual_core_clock_mhz ===
+hardware probe actual_core_clock_mhz attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe actual_core_clock_mhz attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe actual_core_clock_mhz attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+=== [3/7] peak_fp32_tflops ===
+hardware probe peak_fp32_tflops attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe peak_fp32_tflops attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe peak_fp32_tflops attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+=== [4/7] dram_bandwidth_gbps ===
+hardware probe dram_bandwidth_gbps attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe dram_bandwidth_gbps attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe dram_bandwidth_gbps attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+=== [5/7] l2_cache_size_kb ===
+hardware probe l2_cache_size_kb attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe l2_cache_size_kb attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe l2_cache_size_kb attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+=== [6/7] l1_latency_cycles ===
+hardware probe l1_latency_cycles attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe l1_latency_cycles attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe l1_latency_cycles attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+=== [7/7] l2_latency_cycles ===
+hardware probe l2_latency_cycles attempt 1: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe l2_latency_cycles attempt 2: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+hardware probe l2_latency_cycles attempt 3: RuntimeError("LLM chat failed after 3 attempts: APIConnectionError('Connection error.')")
+Wrote /workspace/output.json
